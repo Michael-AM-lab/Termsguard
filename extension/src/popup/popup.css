@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.popup {
+  width: 360px;
+  min-height: 200px;
+  padding: 16px;
+}
+
+.popup h1 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.doc-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+
+.doc-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.doc-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e8f0fe;
+  color: #1a56c4;
+}
+
+.doc-title {
+  font-size: 14px;
+}
