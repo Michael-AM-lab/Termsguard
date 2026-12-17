@@ -1,0 +1,28 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Document {
+  id          String     @id @default(cuid())
+  url         String
+  domain      String
+  type        String
+  contentHash String     @unique
+  createdAt   DateTime   @default(now())
+  analyses    Analysis[]
+}
+
+model Analysis {
+  id         String   @id @default(cuid())
+  documentId String
+  document   Document @relation(fields: [documentId], references: [id])
+  summary    String
+  severity   String
+  findings   Json
+  createdAt  DateTime @default(now())
+}
