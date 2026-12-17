@@ -10,6 +10,7 @@ export default defineManifest({
     default_popup: "src/popup/index.html",
   },
   permissions: ["activeTab", "storage"],
+  host_permissions: ["<all_urls>"],
   content_scripts: [
     {
       matches: ["<all_urls>"],
